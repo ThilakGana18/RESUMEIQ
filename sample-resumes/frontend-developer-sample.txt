@@ -1,0 +1,56 @@
+JOHN DOE
+Frontend Developer
+Email: john.doe@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Results-driven Frontend Developer with 5+ years of experience building responsive web applications using React, JavaScript, and modern CSS frameworks. Passionate about creating intuitive user interfaces and optimizing performance.
+
+WORK EXPERIENCE
+
+Senior Frontend Developer | Tech Solutions Inc. | 2021 - Present
+• Built and maintained 15+ production React applications serving 100K+ daily users
+• Improved page load performance by 40% through code splitting and lazy loading
+• Led migration from jQuery to React, reducing codebase by 30%
+• Implemented responsive design using Tailwind CSS and Bootstrap
+• Collaborated with UX team to develop accessible UI components
+• Reduced bug reports by 25% through comprehensive testing with Jest
+
+Frontend Developer | Digital Agency Co. | 2019 - 2021
+• Developed custom WordPress themes using HTML, CSS, and JavaScript
+• Created interactive data visualizations using D3.js and Chart.js
+• Optimized images and assets, improving site speed by 35%
+• Implemented REST API integrations for dynamic content
+• Worked in agile sprints with daily stand-ups and code reviews
+
+Junior Web Developer | StartUp Labs | 2018 - 2019
+• Built landing pages and marketing websites using HTML, CSS, JavaScript
+• Maintained version control using Git and GitHub
+• Fixed cross-browser compatibility issues
+• Collaborated with designers to implement pixel-perfect designs
+
+TECHNICAL SKILLS
+
+Core: JavaScript, TypeScript, React, HTML5, CSS3, Redux, Next.js
+Frameworks/Libraries: Vue.js, Angular, Webpack, Vite, SASS, Styled Components
+Tools: Git, npm, Figma, Chrome DevTools, VS Code
+Testing: Jest, React Testing Library, Cypress
+Other: REST APIs, GraphQL, Responsive Design, Web Accessibility, Agile/Scrum
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | 2014 - 2018
+
+CERTIFICATIONS
+• AWS Certified Developer Associate (2022)
+• Meta Frontend Developer Professional Certificate (2021)
+
+PROJECTS
+• Portfolio Website - Built with React and Three.js, deployed on Vercel
+• Task Manager App - Full-stack application using React and Node.js
+• E-commerce Dashboard - Admin panel with real-time analytics
+
+ACHIEVEMENTS
+• Increased conversion rate by 20% through A/B testing and optimization
+• Mentored 3 junior developers, improving team productivity
+• Published technical articles on Medium with 5K+ reads
